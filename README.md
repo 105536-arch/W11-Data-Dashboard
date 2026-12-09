@@ -1,4 +1,6 @@
-# W11｜學生學習表現儀表板
+# W11｜學生學習表現儀表板<img width="1920" height="947" alt="image" src="https://github.com/user-attachments/assets/eacc3f8c-02d9-4733-878c-b30def2c3ac8" /><img width="1897" height="938" alt="image" src="https://github.com/user-attachments/assets/94c7f6e3-1681-4d85-8d92-890835f72ce8" />
+
+
 
 ## 1. 作品簡介與執行結果
 
