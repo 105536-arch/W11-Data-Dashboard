@@ -1,4 +1,4 @@
-# W11｜學生學習表現儀表板<img width="1920" height="947" alt="image" src="https://github.com/user-attachments/assets/eacc3f8c-02d9-4733-878c-b30def2c3ac8" /><img width="1897" height="938" alt="image" src="https://github.com/user-attachments/assets/94c7f6e3-1681-4d85-8d92-890835f72ce8" />
+# W11｜學生學習表現儀表板
 
 
 
@@ -6,7 +6,7 @@
 
 - **本週目標**：利用 Python 與 Streamlit 製作互動式學生學習表現儀表板，將資料整理並視覺化，方便使用者查看與分析學生的學習狀況。
 - **執行畫面 / 圖表 / 網頁連結**：
-  （在此貼上 Streamlit 執行畫面截圖）
+<img width="1920" height="947" alt="image" src="https://github.com/user-attachments/assets/eacc3f8c-02d9-4733-878c-b30def2c3ac8" /><img width="1897" height="938" alt="image" src="https://github.com/user-attachments/assets/94c7f6e3-1681-4d85-8d92-890835f72ce8" />
 
 ## 2. 本週核心觀察與 Challenge
 
